@@ -8,7 +8,7 @@
     "lib": "vue-cli-service build --target lib --name zw-demi src/App.js",
     "build": "vue-cli-service build",
     "lint": "vue-cli-service lint",
-    "postinstall": "node -e \"try{require('./src/scripts/index.js')}catch(e){}\""
+    "postinstall": "node -e \"try{require('./src/scripts/index.js')}catch(e){console.warn('[zw-demi] postinstall warning:',e.message)}\""
   },
   "dependencies": {
     "core-js": "^3.8.3",
