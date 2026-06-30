@@ -17,7 +17,7 @@ npm run dev
 
 ```
 1. npm login
-  登录 npm, npm login zengwei11223
+  登录 npm
 
 2. 执行命令 npm run lib
 
